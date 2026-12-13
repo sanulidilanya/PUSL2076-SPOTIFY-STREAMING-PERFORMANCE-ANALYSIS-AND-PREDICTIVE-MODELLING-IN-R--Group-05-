@@ -56,7 +56,8 @@ Chathuni Vimendika (Member 4)-
 
 Aliff Zahara (Member 5)-
   1. Logistic Regression model development using R (02_Logistic_Regression).
-  2. Section 4 – Modelling Methodology of report writing.    
+  2. Critical literature review 
+  3. Section 4 – Modelling Methodology of report writing.    
                               
 Yehansa Hettiarachchi (Member 6)-
   1. K_Means_Clustering
