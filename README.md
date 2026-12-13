@@ -23,6 +23,7 @@ Aliff Zahara (Member 2)-
 2. Section 4 – Modelling Methodology of report writing.    
                               
 Yehansa Hettiarachchi (Member 6)-
+
   1.K_Means_Clustering
   2.Section 1 - Introduction and business problem
                                  
