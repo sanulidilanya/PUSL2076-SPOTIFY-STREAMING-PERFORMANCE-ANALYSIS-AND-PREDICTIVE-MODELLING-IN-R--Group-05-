@@ -11,7 +11,8 @@ Contributions done by each member from group 05;
 
 Sanuli Dilanya (Member 1)-
   1. R Studio data preparation (01_1_Data_preparation).
-  2. section 2 and conclusion of report writing.
+  2. section 2 - Dataset description and preparation. 
+  3. section 7 - conclusion of report writing.
 
 Apsara Sewmini (Member 2)-
   1. Exploratory Data Analysis (EDA) using R (01_EDA).
@@ -19,12 +20,11 @@ Apsara Sewmini (Member 2)-
   3. Section 4 – Modelling Methodology of report writing.
    
 Aliff Zahara (Member 5)-
-1. Logistic Regression model development using R (02_Logistic_Regression).
-2. Section 4 – Modelling Methodology of report writing.    
+  1. Logistic Regression model development using R (02_Logistic_Regression).
+  2. Section 4 – Modelling Methodology of report writing.    
                               
 Yehansa Hettiarachchi (Member 6)-
-
   1.K_Means_Clustering
-  
-  2.Section 1 - Introduction and business problem
+  2. Executive summary 
+  3.Section 1 - introduction and business problem
                                  
