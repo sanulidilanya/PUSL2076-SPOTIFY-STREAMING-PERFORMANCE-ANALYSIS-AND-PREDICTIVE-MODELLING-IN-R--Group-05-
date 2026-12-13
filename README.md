@@ -23,7 +23,12 @@ Joannah Stephen (Member 3)-
   1. Visualization
   2. Limitations and Assumptions
   3. Model Setup
-   
+
+Chathuni Vimendika (Member 4)-
+1.Linear Regression Model development
+2.Business Recommendations
+3.Split Files
+
 Aliff Zahara (Member 5)-
   1. Logistic Regression model development using R (02_Logistic_Regression).
   2. Section 4 – Modelling Methodology of report writing.    
