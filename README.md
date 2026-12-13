@@ -1,5 +1,6 @@
-**SPOTIFY STREAMING PERFORMANCE ANALYSIS AND PREDICTIVE MODELLING IN R (Group 05)
-**Members- Apsara, Chathuni, Joannah, Sanuli, Yehansa, Zahara
+SPOTIFY STREAMING PERFORMANCE ANALYSIS AND PREDICTIVE MODELLING IN R (Group 05)
+
+Members- Apsara, Chathuni, Joannah, Sanuli, Yehansa, Zahara
 
 
 Data Source & Acknowledgments: (Kaggle: Yogesh Mishra)
