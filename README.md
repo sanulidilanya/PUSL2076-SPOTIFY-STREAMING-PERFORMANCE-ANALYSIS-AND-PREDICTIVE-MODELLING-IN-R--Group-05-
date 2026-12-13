@@ -1,4 +1,4 @@
-# Group-05--R-Project
+#SPOTIFY STREAMING PERFORMANCE ANALYSIS AND PREDICTIVE MODELLING IN R (Group 05)
 Members- Apsara, Chathuni, Joannah, Sanuli, Yehansa, Zahara
 
 
