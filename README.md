@@ -20,9 +20,9 @@ Apsara Sewmini (Member 2)-
   3. Section 4 – Modelling Methodology of report writing.
 
 Joannah Stephen (Member 3)-
-  1.Visualization
-  2.Limitations and Assumptions
-  3.Model Setup
+  1. Visualization
+  2. Limitations and Assumptions
+  3. Model Setup
    
 Aliff Zahara (Member 5)-
   1. Logistic Regression model development using R (02_Logistic_Regression).
