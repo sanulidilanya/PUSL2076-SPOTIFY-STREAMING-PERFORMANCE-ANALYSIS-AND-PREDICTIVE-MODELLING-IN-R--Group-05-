@@ -7,6 +7,11 @@ Data Source & Acknowledgments: (Kaggle: Yogesh Mishra)
 https://www.kaggle.com/datasets/yogeshm01/spotify-artist-streaming-analytics-20152025/data
 (This dataset is synthetic rather than from a real-world Spotify dataset. This dataset designed which is closely precise to replicate of Spotify's underlying patterns. )
 
+Contributions done by each member from group 05;
 
+Sanuli Dilanya (Member 1)-
+  1. R Studio data preparation.
+  2. section 2 and conclusion of report writing.
+     
                               
                               
