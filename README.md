@@ -18,7 +18,7 @@ Apsara Sewmini (Member 2)-
   2. Section 3 - Exploratory Data Analysis of report writing.
   3. Section 4 – Modelling Methodology of report writing.
    
-Aliff Zahara (Member 2)-
+Aliff Zahara (Member 5)-
 1. Logistic Regression model development using R (02_Logistic_Regression).
 2. Section 4 – Modelling Methodology of report writing.    
                               
