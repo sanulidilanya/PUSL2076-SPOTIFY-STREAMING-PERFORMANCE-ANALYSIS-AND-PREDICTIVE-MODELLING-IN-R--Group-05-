@@ -22,4 +22,7 @@ Aliff Zahara (Member 2)-
 1. Logistic Regression model development using R (02_Logistic_Regression).
 2. Section 4 – Modelling Methodology of report writing.    
                               
-                              
+Yehansa Hettiarachchi (Member 6)-
+  1.K_Means_Clustering
+  2.Section 1 - Introduction and business problem
+                                 
