@@ -10,7 +10,7 @@ https://www.kaggle.com/datasets/yogeshm01/spotify-artist-streaming-analytics-201
 Contributions done by each member from group 05;
 
 Sanuli Dilanya (Member 1)-
-  1. R Studio data preparation.
+  1. R Studio data preparation (01_1_Data_preparation).
   2. section 2 and conclusion of report writing.
      
                               
