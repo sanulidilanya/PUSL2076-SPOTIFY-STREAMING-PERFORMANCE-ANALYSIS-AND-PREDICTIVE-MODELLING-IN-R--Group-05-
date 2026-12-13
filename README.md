@@ -13,8 +13,8 @@ Sanuli Dilanya (Member 1)-
   1. R Studio data preparation (01_1_Data_preparation).
   2. section 2 and conclusion of report writing.
      
-Aliff Zahara (Member )-
+Aliff Zahara (Member 2)-
 1. Logistic Regression model development using R (02_Logistic_Regression).
-2. Section 4 – Modelling Methodology of the project report, covering Linear Regression, Logistic Regression and K-Means Clustering.    
+2. Section 4 – Modelling Methodology of report writing.    
                               
                               
